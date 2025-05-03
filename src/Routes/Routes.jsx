@@ -10,6 +10,8 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
+        path: "/",
+        loader: () => fetch("/doctors.json"),
         Component: Home,
       },
     ],
