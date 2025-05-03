@@ -6,7 +6,7 @@ import Navlinks from "../Navlinks/Navlinks";
 
 const Navbar = () => {
   return (
-    <nav className="navbar w-screen px-14">
+    <nav className="navbar lg:max-w-screen-2xl lg:px-14 lg:mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -30,43 +30,18 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            {/* <li>
-                <NavLink to={"/"}>Home</NavLink>
-              </li>
-              <li>
-                <NavLink to={"/bookings"}>My-Bookings</NavLink>
-              </li>
-              <li>
-                <NavLink to={"/blogs"}>Blogs</NavLink>
-              </li>
-              <li>
-                <NavLink to={"/contact"}>Contact Us</NavLink>
-              </li> */}
             <Navlinks></Navlinks>
           </ul>
         </div>
-        {/* <a className="btn btn-ghost text-xl">daisyUI</a> */}
         <Link to={"/"}>
           <div className="flex gap-2 items-center">
-            <img className="w-11 h-11" src={logo} alt="" />
-            <span className="text-3xl font-bold">Phudu</span>
+            <img className="w-6 h-6 lg:w-11 lg:h-11" src={logo} alt="" />
+            <span className="text-lg lg:text-3xl font-bold">Phudu</span>
           </div>
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1 gap-2">
-          {/* <li>
-              <NavLink to={"/"}>Home</NavLink>
-            </li>
-            <li>
-              <NavLink to={"/bookings"}>My-Bookings</NavLink>
-            </li>
-            <li>
-              <NavLink to={"/blogs"}>Blogs</NavLink>
-            </li>
-            <li>
-              <NavLink to={"/contact"}>Contact Us</NavLink>
-            </li> */}
           <Navlinks></Navlinks>
         </ul>
       </div>

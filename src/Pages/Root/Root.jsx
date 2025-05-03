@@ -5,13 +5,11 @@ import { Outlet } from "react-router";
 
 const Root = () => {
   return (
-    <>
-      <main className="bg-[#efefef]">
-        <Navbar></Navbar>
-        <Outlet></Outlet>
-        <Footer></Footer>
-      </main>
-    </>
+    <main className="bg-[#efefef]">
+      <Navbar></Navbar>
+      <Outlet></Outlet>
+      <Footer></Footer>
+    </main>
   );
 };
 
