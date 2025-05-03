@@ -1,9 +1,21 @@
 import { createBrowserRouter } from "react-router";
 import React from "react";
+import Root from "../Pages/Root/Root";
+import Home from "../Pages/Home/Home";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <div>Hello World</div>,
+    Component: Root,
+    children: [
+      {
+        index: true,
+        Component: Home,
+      },
+    ],
+  },
+  {
+    path: "*",
+    element: <h1>Error</h1>,
   },
 ]);
