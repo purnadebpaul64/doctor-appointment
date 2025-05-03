@@ -4,6 +4,7 @@ import Root from "../Pages/Root/Root";
 import Home from "../Pages/Home/Home";
 import DoctorDetails from "../Pages/DoctorDetails/DoctorDetails";
 import DoctorDetailError from "../Pages/DoctorDetailError/DoctorDetailError";
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 
 export const router = createBrowserRouter([
   {
@@ -26,6 +27,6 @@ export const router = createBrowserRouter([
   },
   {
     path: "*",
-    element: <h1>Error</h1>,
+    Component: ErrorPage,
   },
 ]);
