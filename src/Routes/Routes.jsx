@@ -3,6 +3,7 @@ import React from "react";
 import Root from "../Pages/Root/Root";
 import Home from "../Pages/Home/Home";
 import DoctorDetails from "../Pages/DoctorDetails/DoctorDetails";
+import DoctorDetailError from "../Pages/DoctorDetailError/DoctorDetailError";
 
 export const router = createBrowserRouter([
   {
@@ -19,6 +20,7 @@ export const router = createBrowserRouter([
         path: "doctor-details/:reg",
         loader: () => fetch("/doctors.json"),
         Component: DoctorDetails,
+        errorElement: <DoctorDetailError></DoctorDetailError>,
       },
     ],
   },

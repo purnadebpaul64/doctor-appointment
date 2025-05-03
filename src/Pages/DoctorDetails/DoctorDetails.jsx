@@ -23,7 +23,7 @@ const DoctorDetails = () => {
   } = doctor;
 
   return (
-    <section className="w-full lg:max-w-screen-2xl px-5 lg:px-14 my-4 lg:my-8">
+    <section className="w-full lg:max-w-screen-2xl px-5 lg:px-14 my-4 lg:my-8 mx-auto">
       <div className="p-4 lg:p-12 bg-white rounded-3xl text-center">
         <h1 className="text-3xl font-bold pb-3">Doctor’s Profile Details</h1>
         <p>{summary}</p>
