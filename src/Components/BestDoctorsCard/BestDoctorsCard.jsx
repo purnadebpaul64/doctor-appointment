@@ -1,5 +1,6 @@
 import React from "react";
 import { FaRegRegistered } from "react-icons/fa6";
+import { Link } from "react-router";
 
 const BestDoctorsCard = ({ data }) => {
   const {
@@ -21,9 +22,9 @@ const BestDoctorsCard = ({ data }) => {
       <div className="flex gap-3">
         <div>
           {availability ? (
-            <div class="badge badge-soft badge-success">Available</div>
+            <div className="badge badge-soft badge-success">Available</div>
           ) : (
-            <div class="badge badge-soft badge-warning">Not Available</div>
+            <div className="badge badge-soft badge-warning">Not Available</div>
           )}
         </div>
         <div className="badge badge-soft badge-primary">
@@ -35,11 +36,13 @@ const BestDoctorsCard = ({ data }) => {
       <div className="border-b-2 border-dashed border-gray-400"></div>
       <div className="flex gap-2 text-[#6f6f6f] text-base items-center">
         <FaRegRegistered />
-        <p>Res No: {registration_number}</p>
+        <p>Reg No: {registration_number}</p>
       </div>
-      <button className="btn btn-outline btn-primary w-full rounded-full">
-        View Details
-      </button>
+      <Link to={`doctor-details/${registration_number}`}>
+        <button className="btn btn-outline btn-primary w-full rounded-full">
+          View Details
+        </button>
+      </Link>
     </div>
   );
 };

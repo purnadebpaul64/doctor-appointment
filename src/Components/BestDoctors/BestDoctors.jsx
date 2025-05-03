@@ -28,7 +28,7 @@ const BestDoctors = ({ doctorsData }) => {
       <div className="text-center mt-10">
         <button
           onClick={() => handleBtnClick()}
-          class="btn btn-primary rounded-full"
+          className="btn btn-primary rounded-full"
         >
           View All Doctors
         </button>
