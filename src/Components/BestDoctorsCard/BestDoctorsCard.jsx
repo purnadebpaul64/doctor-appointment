@@ -15,7 +15,7 @@ const BestDoctorsCard = ({ data }) => {
   return (
     <div className="bg-white rounded-3xl p-6 space-y-4">
       <img
-        className="rounded-2xl h-62 w-full object-cover object-top"
+        className="rounded-2xl h-72 w-full object-cover object-top"
         src={image}
         alt=""
       />

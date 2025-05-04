@@ -1,6 +1,7 @@
 import { useLoaderData, useParams, useNavigate, Navigate } from "react-router";
 import { FaRegRegistered } from "react-icons/fa6";
 import { addData } from "../../Utility/DB";
+import { toast } from "react-toastify";
 
 const DoctorDetails = () => {
   const { reg } = useParams();
@@ -27,6 +28,7 @@ const DoctorDetails = () => {
     navigate("/bookings");
   };
 
+  const notify = () => toast.success("Appointment Added Succesfully");
   return (
     <section className="w-full lg:max-w-screen-2xl px-5 lg:px-14 my-4 lg:my-8 mx-auto">
       <div className="p-4 lg:p-12 bg-white rounded-3xl text-center">

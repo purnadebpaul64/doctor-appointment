@@ -1,3 +1,7 @@
+import { toast } from "react-toastify";
+const notify = () => toast.error("Appointment Already Added");
+const notify2 = () => toast.success("Appointment Already Added");
+
 const getStoredData = () => {
   const getStoredDataStr = localStorage.getItem("bookingList");
   if (getStoredDataStr) {
@@ -9,11 +13,12 @@ const getStoredData = () => {
 const addData = (reg) => {
   const storeBookingData = getStoredData();
   if (storeBookingData.includes(reg)) {
-    alert("already added");
+    notify();
   } else {
     storeBookingData.push(reg);
     const data = JSON.stringify(storeBookingData);
     localStorage.setItem("bookingList", data);
+    notify2();
   }
 };
 

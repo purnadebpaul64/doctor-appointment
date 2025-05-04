@@ -1,5 +1,5 @@
 import React from "react";
-// import { removeData } from "../../Utility/DB";
+import { toast } from "react-toastify";
 
 const BookingCard = ({ bookingdata, onRemove }) => {
   const { registration_number, name, education, speciality, fee } = bookingdata;
@@ -7,6 +7,8 @@ const BookingCard = ({ bookingdata, onRemove }) => {
   const handleCancel = () => {
     onRemove(registration_number);
   };
+
+  const notify = () => toast.error("Appointment Cancelled Succesfully");
 
   return (
     <div className="bg-white p-5 rounded-3xl mb-5">
@@ -21,7 +23,10 @@ const BookingCard = ({ bookingdata, onRemove }) => {
       </div>
       <div className="border-1 border-dashed border-[#cfcfcf] my-3"></div>
       <button
-        onClick={handleCancel}
+        onClick={() => {
+          handleCancel();
+          notify();
+        }}
         className="mt-2 btn btn-outline btn-error w-full text-xl font-semibold rounded-full"
       >
         Cancel Appointment
