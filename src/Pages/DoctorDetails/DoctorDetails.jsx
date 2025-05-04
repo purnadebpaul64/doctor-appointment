@@ -1,5 +1,4 @@
-import React from "react";
-import { useLoaderData, useParams } from "react-router";
+import { useLoaderData, useParams, useNavigate, Navigate } from "react-router";
 import { FaRegRegistered } from "react-icons/fa6";
 import { addData } from "../../Utility/DB";
 
@@ -22,8 +21,10 @@ const DoctorDetails = () => {
     summary,
   } = doctor;
 
+  const navigate = useNavigate();
   const handleBookingButton = (reg) => {
     addData(reg);
+    navigate("/bookings");
   };
 
   return (
