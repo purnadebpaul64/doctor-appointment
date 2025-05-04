@@ -3,7 +3,7 @@ import React from "react";
 const BookingCard = ({ bookingdata }) => {
   const { name, education, speciality, fee } = bookingdata;
   return (
-    <div className="bg-white p-5 rounded-3xl mt-5">
+    <div className="bg-white p-5 rounded-3xl mb-5">
       <div className="flex items-center justify-between">
         <div>
           <h2 className="text-2xl font-bold mb-2">{name}</h2>

@@ -8,7 +8,7 @@
     "registration_number": "DMC-12345",
     "designation": "Consultant Physician",
     "workplace": "Square Hospital, Dhaka",
-    "fee": "1500 BDT",
+    "fee": 1500,
     "availability": true,
     "availability_days": ["Sunday", "Tuesday", "Thursday"],
     "summary": "Dr. Ayesha Rahman is a Consultant Physician with 12 years of experience in Internal Medicine. She holds an MBBS and FCPS (Medicine) and is currently affiliated with Square Hospital, Dhaka. Her expertise includes diagnosing and managing complex internal health conditions. Dr. Rahman is known for her compassionate care and deep medical knowledge. She is available for consultations on Sunday, Tuesday, and Thursday. Her consultation fee is 1500 BDT, and she is registered under DMC-12345."
@@ -22,7 +22,7 @@
     "registration_number": "DMC-56789",
     "designation": "Senior Consultant",
     "workplace": "United Hospital, Dhaka",
-    "fee": "1800 BDT",
+    "fee": 1800,
     "availability": true,
     "availability_days": ["Monday", "Wednesday", "Saturday"],
     "summary": "With 15 years of experience, Dr. Kamal Uddin is a seasoned Orthopedic Surgeon specializing in bone and joint care. He holds an MBBS and MS in Orthopedics and practices as a Senior Consultant at United Hospital, Dhaka. Dr. Uddin is well-regarded for performing complex surgeries and managing trauma cases. He is available on Monday, Wednesday, and Saturday. His consultation fee is 1800 BDT, and his registration number is DMC-56789."
@@ -36,7 +36,7 @@
     "registration_number": "DMC-23456",
     "designation": "Assistant Professor",
     "workplace": "Bangabandhu Sheikh Mujib Medical University",
-    "fee": "1200 BDT",
+    "fee": 1200,
     "availability": false,
     "availability_days": ["Sunday", "Tuesday", "Thursday"],
     "summary": "Dr. Nusrat Jahan, an Assistant Professor at BSMMU, is a Gynecologist with 10 years of experience. She holds an MBBS and FCPS in Gynecology. She specializes in women’s reproductive health and pregnancy care. Known for her empathetic approach, she serves patients on Sunday, Tuesday, and Thursday. Her consultation fee is 1200 BDT. She is registered under DMC-23456 and continues to advance women's healthcare in Bangladesh."
@@ -50,7 +50,7 @@
     "registration_number": "DMC-34567",
     "designation": "Professor",
     "workplace": "National Institute of Cardiovascular Diseases",
-    "fee": "2000 BDT",
+    "fee": 2000,
     "availability": true,
     "availability_days": ["Monday", "Wednesday", "Friday"],
     "summary": "A veteran Cardiologist with 20 years of experience, Dr. Imran Hossain is a Professor at the National Institute of Cardiovascular Diseases. He holds an MBBS and MD in Cardiology. Dr. Hossain treats various heart-related conditions and provides preventive cardiac care. He is available on Monday, Wednesday, and Friday. His consultation fee is 2000 BDT. He is registered under DMC-34567 and is recognized for his expertise in heart health."
@@ -64,7 +64,7 @@
     "registration_number": "DMC-45678",
     "designation": "Specialist",
     "workplace": "Popular Diagnostic Center, Dhanmondi",
-    "fee": "1000 BDT",
+    "fee": 1000,
     "availability": true,
     "availability_days": ["Saturday", "Monday", "Wednesday"],
     "summary": "Dr. Rifat Sultana is a Dermatologist with 8 years of experience, practicing at Popular Diagnostic Center, Dhanmondi. She holds an MBBS and DDV and specializes in treating skin, hair, and nail conditions. Patients appreciate her attention to cosmetic concerns and medical dermatology. Available on Saturday, Monday, and Wednesday, she charges a consultation fee of 1000 BDT. Her registration number is DMC-45678."
@@ -78,7 +78,7 @@
     "registration_number": "DMC-56780",
     "designation": "Associate Professor",
     "workplace": "Apollo Hospitals Dhaka",
-    "fee": "2200 BDT",
+    "fee": 2200,
     "availability": true,
     "availability_days": ["Sunday", "Tuesday", "Thursday"],
     "summary": "With 13 years of experience, Dr. Tanvir Ahmed is a Neurologist affiliated with Apollo Hospitals Dhaka. He holds an MBBS and MD in Neurology and treats neurological disorders such as stroke, epilepsy, and Parkinson’s disease. His patients value his detailed diagnoses and personalized care. He is available on Sunday, Tuesday, and Thursday. His consultation fee is 2200 BDT, and he is registered under DMC-56780."
@@ -92,7 +92,7 @@
     "registration_number": "DMC-67891",
     "designation": "Consultant",
     "workplace": "Labaid Hospital, Gulshan",
-    "fee": "1300 BDT",
+    "fee": 1300,
     "availability": true,
     "availability_days": ["Monday", "Wednesday", "Friday"],
     "summary": "Dr. Mehnaz Rahim is an experienced ENT Specialist with 9 years in the field. She holds an MBBS and MS in ENT and is currently a Consultant at Labaid Hospital, Gulshan. Dr. Rahim treats ear, nose, and throat disorders with precision. She is available on Monday, Wednesday, and Friday. Her consultation fee is 1300 BDT, and her registration number is DMC-67891."
@@ -106,7 +106,7 @@
     "registration_number": "DMC-78912",
     "designation": "Senior Consultant",
     "workplace": "Ibn Sina Hospital, Dhanmondi",
-    "fee": "1600 BDT",
+    "fee": 1600,
     "availability": true,
     "availability_days": ["Sunday", "Tuesday", "Friday"],
     "summary": "A Senior Consultant Urologist with 14 years of experience, Dr. Faridul Alam works at Ibn Sina Hospital, Dhanmondi. He holds an MBBS and MS in Urology. He specializes in kidney, bladder, and urinary tract treatments. Available on Sunday, Tuesday, and Friday, Dr. Alam charges a consultation fee of 1600 BDT. He is registered under DMC-78912 and is known for effective surgical interventions."
@@ -120,7 +120,7 @@
     "registration_number": "DMC-89123",
     "designation": "Consultant Pediatrician",
     "workplace": "Shishu Hospital, Dhaka",
-    "fee": "1100 BDT",
+    "fee": 1100,
     "availability": true,
     "availability_days": ["Saturday", "Monday", "Thursday"],
     "summary": "Dr. Faria Hossain is a Pediatrician with 11 years of experience, working as a Consultant at Shishu Hospital, Dhaka. Holding an MBBS and FCPS in Pediatrics, she treats childhood illnesses with great care and warmth. She is available on Saturday, Monday, and Thursday. Her fee is 1100 BDT, and her registration number is DMC-89123. Dr. Faria is highly trusted by parents for managing children’s health."
@@ -134,7 +134,7 @@
     "registration_number": "DMC-91234",
     "designation": "Consultant Surgeon",
     "workplace": "Dhaka Medical College Hospital",
-    "fee": "1700 BDT",
+    "fee": 1700,
     "availability": false,
     "availability_days": ["Sunday", "Tuesday", "Thursday"],
     "summary": "With 17 years of surgical experience, Dr. Zahidul Islam is a General Surgeon at Dhaka Medical College Hospital. He holds an MBBS and FCPS in Surgery and handles a variety of surgical procedures. Dr. Islam is available on Sunday, Tuesday, and Thursday. His consultation fee is 1700 BDT, and he is registered under DMC-91234. Patients value his precision and commitment to post-surgical care."
@@ -148,7 +148,7 @@
     "registration_number": "DMC-02345",
     "designation": "Consultant",
     "workplace": "Mental Health Center, Dhaka",
-    "fee": "900 BDT",
+    "fee": 900,
     "availability": true,
     "availability_days": ["Monday", "Wednesday", "Friday"],
     "summary": "Dr. Tahmina Akter is a Psychiatrist with 7 years of experience, practicing at the Mental Health Center, Dhaka. She holds an MBBS and MD in Psychiatry. Her focus is on mental health issues including depression, anxiety, and bipolar disorder. She is available on Monday, Wednesday, and Friday. Her consultation fee is 900 BDT, and her registration number is DMC-02345."
@@ -162,7 +162,7 @@
     "registration_number": "DMC-13456",
     "designation": "Consultant",
     "workplace": "City Hospital, Dhaka",
-    "fee": "1000 BDT",
+    "fee": 1000,
     "availability": true,
     "availability_days": ["Saturday", "Monday", "Thursday"],
     "summary": "Dr. Mahmud Hasan is a Child Specialist with 10 years of experience, currently practicing at City Hospital, Dhaka. He holds an MBBS and DCH and provides expert care in child health, immunizations, and nutrition. Dr. Hasan is available on Saturday, Monday, and Thursday. His consultation fee is 1000 BDT. He is registered under DMC-13456 and is known for his kind, child-friendly demeanor."
