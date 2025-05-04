@@ -17,4 +17,10 @@ const addData = (reg) => {
   }
 };
 
-export { getStoredData, addData };
+const removeData = (reg) => {
+  const storeBookingData = getStoredData();
+  const updatedData = storeBookingData.filter((item) => item !== reg);
+  localStorage.setItem("bookingList", JSON.stringify(updatedData));
+};
+
+export { getStoredData, addData, removeData };

@@ -1,7 +1,13 @@
 import React from "react";
+// import { removeData } from "../../Utility/DB";
 
-const BookingCard = ({ bookingdata }) => {
-  const { name, education, speciality, fee } = bookingdata;
+const BookingCard = ({ bookingdata, onRemove }) => {
+  const { registration_number, name, education, speciality, fee } = bookingdata;
+
+  const handleCancel = () => {
+    onRemove(registration_number);
+  };
+
   return (
     <div className="bg-white p-5 rounded-3xl mb-5">
       <div className="flex items-center justify-between">
@@ -14,7 +20,10 @@ const BookingCard = ({ bookingdata }) => {
         <p className="text-[#6f6f6f]">Appoinment Fee: {fee} + Vat</p>
       </div>
       <div className="border-1 border-dashed border-[#cfcfcf] my-3"></div>
-      <button className=" mt-2 btn btn-outline btn-error w-full text-xl font-semibold rounded-full">
+      <button
+        onClick={handleCancel}
+        className="mt-2 btn btn-outline btn-error w-full text-xl font-semibold rounded-full"
+      >
         Cancel Appointment
       </button>
     </div>
