@@ -5,6 +5,7 @@ import Home from "../Pages/Home/Home";
 import DoctorDetails from "../Pages/DoctorDetails/DoctorDetails";
 import DoctorDetailError from "../Pages/DoctorDetailError/DoctorDetailError";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
+import Booking from "../Pages/Booking/Booking";
 
 export const router = createBrowserRouter([
   {
@@ -22,6 +23,11 @@ export const router = createBrowserRouter([
         loader: () => fetch("/doctors.json"),
         Component: DoctorDetails,
         errorElement: <DoctorDetailError></DoctorDetailError>,
+      },
+      {
+        path: "bookings",
+        loader: () => fetch("/doctors.json"),
+        Component: Booking,
       },
     ],
   },

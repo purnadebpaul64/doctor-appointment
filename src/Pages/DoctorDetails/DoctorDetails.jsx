@@ -1,6 +1,7 @@
 import React from "react";
 import { useLoaderData, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa6";
+import { addData } from "../../Utility/DB";
 
 const DoctorDetails = () => {
   const { reg } = useParams();
@@ -8,7 +9,6 @@ const DoctorDetails = () => {
   const doctor = doctorDetails.find(
     (doctor) => doctor.registration_number === reg
   );
-
   const {
     image,
     name,
@@ -21,6 +21,10 @@ const DoctorDetails = () => {
     fee,
     summary,
   } = doctor;
+
+  const handleBookingButton = (reg) => {
+    addData(reg);
+  };
 
   return (
     <section className="w-full lg:max-w-screen-2xl px-5 lg:px-14 my-4 lg:my-8 mx-auto">
@@ -108,7 +112,10 @@ const DoctorDetails = () => {
             for today only. We appreciate your understanding and cooperation.
           </span>
         </div>
-        <button class="btn btn-primary w-full rounded-full mt-5">
+        <button
+          onClick={() => handleBookingButton(reg)}
+          class="btn btn-primary w-full rounded-full mt-5"
+        >
           Book Appointment Now
         </button>
       </div>
