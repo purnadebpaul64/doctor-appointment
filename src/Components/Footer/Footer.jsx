@@ -22,16 +22,22 @@ const Footer = () => {
         </div>
         <div className="divider"></div>
         <div className="flex gap-4">
-          <a href="https://www.facebook.com" target="_black">
+          <a
+            href="https://www.facebook.com/sanju.paul.58118774"
+            target="_black"
+          >
             <FaFacebook size={25} />
           </a>
-          <a href="" target="_black">
+          <a href="https://github.com/purnadebpaul64" target="_black">
             <FaGithub size={25} />
           </a>
-          <a href="" target="_black">
+          <a
+            href="www.linkedin.com/in/purna-deb-paul-65735935b"
+            target="_black"
+          >
             <FaLinkedin size={25} />
           </a>
-          <a href="" target="_black">
+          <a href="http://instagram.com/pl_san_ju/" target="_black">
             <FaInstagramSquare size={25} />
           </a>
         </div>
