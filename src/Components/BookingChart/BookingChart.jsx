@@ -4,7 +4,7 @@ import { BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid } from "recharts";
 const BookingChart = ({ bookingList }) => {
   const colors = ["#0088FE", "#00C49F", "#FFBB28", "#FF8042", "red", "pink"];
   const data = bookingList;
-  console.log(data);
+  // console.log(data);
 
   const getPath = (x, y, width, height) => {
     return `M${x},${y + height}C${x + width / 3},${y + height} ${
@@ -23,18 +23,18 @@ const BookingChart = ({ bookingList }) => {
     return <path d={getPath(x, y, width, height)} stroke="none" fill={fill} />;
   };
   return (
-    <div className="p-12 w-full lg:max-w-screen-2xl px-5 lg:px-14 my-4 lg:my-8 mx-auto bg-white rounded-3xl flex justify-center">
+    <div className="p-3 lg:p-12 w-full lg:max-w-screen-2xl my-4 lg:my-8 mx-auto bg-white rounded-3xl flex justify-center">
       {/* <h1>chart</h1> */}
       <BarChart
         width={1000}
         height={500}
         data={data}
-        margin={{
-          top: 20,
-          right: 30,
-          left: 20,
-          bottom: 5,
-        }}
+        // margin={{
+        //   top: 20,
+        //   right: 30,
+        //   left: 20,
+        //   bottom: 5,
+        // }}
       >
         <CartesianGrid strokeDasharray="3 3" />
         <XAxis dataKey="name" />

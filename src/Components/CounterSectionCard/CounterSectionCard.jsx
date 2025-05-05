@@ -8,8 +8,8 @@ import CountUp from "react-countup";
 
 const CounterSectionCard = () => {
   return (
-    <section className="grid grid-cols-1 lg:grid-cols-4 lg:gap-5">
-      <div className="p-10 bg-white rounded-3xl">
+    <section className="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-5">
+      <div className="p-5 lg:p-10 bg-white rounded-3xl">
         <img className="pb-4" src={doctor} alt="" />
         <CountUp
           start={0}
@@ -17,12 +17,12 @@ const CounterSectionCard = () => {
           duration={5}
           suffix="+"
           delay={2}
-          className="text-6xl font-bold"
+          className="text-3xl lg:text-6xl font-bold"
         />
         <p className="text-[#6f6f6f] pt-2">Total Doctors</p>
       </div>
 
-      <div className="p-10 bg-white rounded-3xl">
+      <div className="p-5 lg:p-10 bg-white rounded-3xl">
         <img className="pb-4" src={review} alt="" />
         <CountUp
           start={0}
@@ -30,12 +30,12 @@ const CounterSectionCard = () => {
           duration={5}
           suffix="+"
           delay={2}
-          className="text-6xl font-bold"
+          className="text-3xl lg:text-6xl font-bold"
         />
         <p className="text-[#6f6f6f] pt-2">Total Reviews</p>
       </div>
 
-      <div className="p-10 bg-white rounded-3xl">
+      <div className="p-5 lg:p-10 bg-white rounded-3xl">
         <img className="pb-4" src={patients} alt="" />
         <CountUp
           start={0}
@@ -43,12 +43,12 @@ const CounterSectionCard = () => {
           duration={5}
           suffix="+"
           delay={2}
-          className="text-6xl font-bold"
+          className="text-3xl lg:text-6xl font-bold"
         />
         <p className="text-[#6f6f6f] pt-2">Total Patients</p>
       </div>
 
-      <div className="p-10 bg-white rounded-3xl">
+      <div className="p-5 lg:p-10 bg-white rounded-3xl">
         <img className="pb-4" src={staffs} alt="" />
         <CountUp
           start={0}
@@ -56,7 +56,7 @@ const CounterSectionCard = () => {
           duration={5}
           suffix="+"
           delay={2}
-          className="text-6xl font-bold"
+          className="text-3xl lg:text-6xl font-bold"
         />
         <p className="text-[#6f6f6f] pt-2">Total Stuffs</p>
       </div>

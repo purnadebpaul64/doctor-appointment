@@ -41,12 +41,12 @@ const Booking = () => {
         </div>
       ) : (
         <>
-          <div className="mb-24">
+          <div className="mb-10 lg:mb-24">
             <BookingChart bookingList={bookingList} />
           </div>
 
           <div>
-            <div className="w-[80%] mx-auto text-center mb-16">
+            <div className="w-[95%] lg:w-[80%] mx-auto text-center mb-8 lg:mb-16">
               <h2 className="text-3xl font-bold mb-3">My Today Appointments</h2>
               <p className="text-[#363636]">
                 Our platform connects you with verified, experienced doctors

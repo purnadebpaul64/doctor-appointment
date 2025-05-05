@@ -12,8 +12,8 @@ const BookingCard = ({ bookingdata, onRemove }) => {
 
   return (
     <div className="bg-white p-5 rounded-3xl mb-5">
-      <div className="flex items-center justify-between">
-        <div>
+      <div className="lg:flex items-center justify-between">
+        <div className="pb-3 lg:pb-0">
           <h2 className="text-2xl font-bold mb-2">{name}</h2>
           <p className="text-[#6f6f6f]">
             {education} - {speciality}
