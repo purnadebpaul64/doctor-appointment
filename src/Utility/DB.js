@@ -1,6 +1,6 @@
 import { toast } from "react-toastify";
 const notify = () => toast.error("Appointment Already Added");
-const notify2 = () => toast.success("Appointment Already Added");
+const notify2 = () => toast.success("Appointment Added Successfully");
 
 const getStoredData = () => {
   const getStoredDataStr = localStorage.getItem("bookingList");

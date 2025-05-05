@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "What is useState and how does it work in React?",
+    "description": "useState is a React hook that let us add state to functional components. It returns a state variable and a function to update it. When the state changes the component re-renders to reflect the new value.",
+    "publish_date": "2025-05-05"
+  },
+  {
+    "id": 2,
+    "title": "What is the purpose of useEffect in React?",
+    "description": "useEffect lets us run side effects in our component, such as fetching data, setting up subscriptions, or updating the DOM. We can control when it runs by passing a dependency array.",
+    "publish_date": "2025-04-28"
+  },
+  {
+    "id": 3,
+    "title": "What is a custom hook in React and when should you use one?",
+    "description": "A custom hook is a reusable JavaScript function that uses built-in React hooks (like useState, useEffect, etc.). It helps us abstract and reuse logic across multiple components, improving code readability and maintainability.",
+    "publish_date": "2025-04-15"
+  },
+  {
+    "id": 4,
+    "title": "Difference between controlled and uncontrolled components? Which one is better?",
+    "description": "Controlled components have their form data controlled by React state. Every change updates the state and re-renders the component. Uncontrolled components store form data in the DOM and are accessed using refs. Controlled components are better for handling complex forms, validation, and dynamic behavior.",
+    "publish_date": "2025-03-30"
+  },
+  {
+    "id": 5,
+    "title": "Tell us something about useFormStatus()",
+    "description": "useFormStatus() is not a built-in React hook, but we can simulate its functionality using useState to track the submission state of a form. It helps manage the form's status during submission, including loading, error, and success states. You can track whether the form is submitting, show error messages if the submission fails, and update the button text (e.g., 'Submitting...'). This is useful when we want to provide feedback to the user during form submission, like disabling form fields or showing loading indicators.",
+    "publish_date": "2025-03-20"
+  }
+]
